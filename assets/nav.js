@@ -1,4 +1,21 @@
 (function () {
+  document.querySelectorAll('.js-email').forEach(function (el) {
+    var user = el.getAttribute('data-user');
+    var domain = el.getAttribute('data-domain');
+    if (!user || !domain) return;
+    var address = user + '@' + domain;
+    var a = document.createElement('a');
+    a.href = 'mailto:' + address;
+    a.textContent = address;
+    var cls = el.getAttribute('data-class');
+    if (cls) a.className = cls;
+    var style = el.getAttribute('data-style');
+    if (style) a.setAttribute('style', style);
+    el.replaceWith(a);
+  });
+})();
+
+(function () {
   var navDiv = document.getElementById('site-nav');
   var section = navDiv ? navDiv.getAttribute('data-section') : null;
   var sectionLabel = section ? '<span class="nav-section-label"></span>' : '';
