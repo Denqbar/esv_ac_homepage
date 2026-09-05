@@ -6,7 +6,8 @@
     var address = user + '@' + domain;
     var a = document.createElement('a');
     a.href = 'mailto:' + address;
-    a.textContent = address;
+    var label = el.getAttribute('data-label');
+    a.textContent = label || address;
     var cls = el.getAttribute('data-class');
     if (cls) a.className = cls;
     var style = el.getAttribute('data-style');
