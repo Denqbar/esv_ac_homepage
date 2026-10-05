@@ -824,6 +824,64 @@ a { color: inherit; text-decoration: none; }
 .wiederladen-section .section-p { color: var(--text-muted-light); }
 .wiederladen-inner { max-width: 800px; margin: 0 auto; }
 
+.wiederladen-course {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 1.5rem 0 2rem;
+}
+.wiederladen-course-info { flex: 1; min-width: 0; }
+.wiederladen-course-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-on-light);
+  margin: 0 0 0.4rem;
+}
+.wiederladen-course-date {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--gold-on-light);
+  margin: 0 0 1rem;
+}
+.wiederladen-course-details {
+  margin: 0 0 1rem;
+  padding-left: 1.1rem;
+  color: var(--text-muted-light);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+.wiederladen-link { color: var(--gold-on-light); font-weight: 600; }
+.wiederladen-qr {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.wiederladen-qr:hover { opacity: 0.8; }
+.wiederladen-qr img {
+  width: 140px;
+  height: 140px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+}
+.wiederladen-qr span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted-light);
+}
+
+@media (max-width: 600px) {
+  .wiederladen-course { flex-direction: column; align-items: center; text-align: center; padding: 1.5rem; }
+  .wiederladen-course-details { text-align: left; }
+}
+
 /* ── Schießen: Kontakt Persons ── */
 .kontakt-persons {
   display: flex;

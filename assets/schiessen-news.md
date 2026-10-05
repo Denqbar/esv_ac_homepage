@@ -27,6 +27,13 @@ Text des Eintrags als normaler Absatz.
 
 ---
 
+## Lehrgang: Wiederladen & Vorderladen – 06./07. November 2027
+2026-10-05
+
+Kombinationskurs Wiederladen & Vorderladen am 06. und 07. November 2027 am Schießstand. Samstag 08:00–17:00 Uhr, Sonntag 08:00–15:00 Uhr. Kursgebühr: 300 €, max. 20 Teilnehmer. Voraussetzungen: Unbedenklichkeitsbescheinigung des zuständigen Ordnungsamts (Bearbeitungszeit ca. 6 Wochen) sowie Mindestalter 21 Jahre (ab 18 Jahren mit Ausnahmegenehmigung). Anfragen und Anmeldungen bei Thomas Trisl, Telefon 0151 626 266 33, oder per E-Mail an trisl.reloading@icloud.com
+
+---
+
 ## Neuer Look für unsere Website!
 2026-08-19
 
